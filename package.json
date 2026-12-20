@@ -1,0 +1,1 @@
+{"name":"cipher-lab","version":"1.0.0","description":"Classical ciphers, code breaking, hashes and passwords for learning","license":"MIT","scripts":{"test":"node tests/run.js","build":"python build.py"}}

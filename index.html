@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cipher Lab: classical ciphers, code breaking, hashes and passwords</title>
+<meta name="description" content="Encrypt and break classical ciphers, analyze letter frequencies, compute hashes, test passwords and solve code challenges. Works offline.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&family=Special+Elite&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script>try{var t=localStorage.getItem("cipher:theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+</head>
+<body>
+<div class="wrap">
+<header class="top"><a class="logo" href="#/">Cipher<span>Lab</span></a>
+<nav class="nav" aria-label="Main"><a href="#/ciphers" data-r="ciphers" aria-current="true">Ciphers</a><a href="#/analyze" data-r="analyze" aria-current="false">Analyze</a><a href="#/hash" data-r="hash" aria-current="false">Hash</a><a href="#/passwords" data-r="passwords" aria-current="false">Passwords</a><a href="#/challenge" data-r="challenge" aria-current="false">Challenge</a><a href="#/learn" data-r="learn" aria-current="false">Learn</a></nav>
+<button class="btn sm" id="tg" type="button" aria-label="Switch light and dark theme">Theme</button></header>
+<main id="app"></main>
+</div>
+<div class="toast" id="toast" role="status"></div>
+<script src="js/util.js"></script>
+<script src="js/rng.js"></script>
+<script src="js/text.js"></script>
+<script src="js/caesar.js"></script>
+<script src="js/vigenere.js"></script>
+<script src="js/affine.js"></script>
+<script src="js/railfence.js"></script>
+<script src="js/substitution.js"></script>
+<script src="js/morse.js"></script>
+<script src="js/encoding.js"></script>
+<script src="js/analysis.js"></script>
+<script src="js/sha256.js"></script>
+<script src="js/hashing.js"></script>
+<script src="js/wordlist.js"></script>
+<script src="js/password.js"></script>
+<script src="js/sentences.js"></script>
+<script src="js/challenge.js"></script>
+<script src="js/registry.js"></script>
+<script src="js/storage.js"></script>
+<script src="js/charts.js"></script>
+<script src="js/views.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
